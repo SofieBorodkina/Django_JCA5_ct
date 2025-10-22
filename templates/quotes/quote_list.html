@@ -1,0 +1,12 @@
+{% extends 'quotes/base.html' %}
+{% block title %}Seznam citátů{% endblock %}
+{% block content %}
+    <h1>Citáty</h1>
+    {% for q in quotes %}
+        <p>"{{ q.text }}"</p>
+        <p><strong>— {{ q.author }}</strong></p>
+        <a href="/quotes/{{ q.pk }}/">detail</a>
+        {% empty %}
+        <p>Zatím žádné citáty.</p>
+    {% endfor %}
+{% endblock %}

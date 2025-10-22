@@ -1,0 +1,8 @@
+{% extends 'quotes/base.html' %}
+{% block title %}Detail citátu{% endblock %}
+{% block content %}
+    <h1>Detail citátu</h1>
+    <p>„{{ quote.text }}“</p>
+    <p><strong>— {{ quote.author }}</strong></p>
+    <a href="/quotes/">Zpět</a>
+{% endblock %}
